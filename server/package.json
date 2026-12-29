@@ -11,7 +11,7 @@
   "dependencies": {
     "@types/diff": "^3.5.2",
     "@types/node-dir": "0.0.32",
-    "diff": "^3.5.0",
+    "diff": "^3.5.1",
     "lua-fmt": "^2.6.0",
     "cfx-luaparse": "^0.3.1",
     "node-dir": "^0.1.16",
